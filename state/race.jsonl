@@ -6384,3 +6384,7 @@
 {"t":"2026-11-28T14:52:55.710Z","step":"lost","net_tip":977948,"target":977948,"since_seen_ms":3902}
 {"t":"2026-11-28T14:53:53.111Z","step":"lost","net_tip":977949,"target":977949,"since_seen_ms":3748}
 {"t":"2026-11-28T15:23:32.449Z","step":"lost","net_tip":977950,"target":977950,"since_seen_ms":3758}
+{"t":"2026-11-28T15:23:35.739Z","step":"post","why":"push:mempool.space:977951","error":true,"ms":443,"since_seen_ms":null,"raw":"State changed during puzzle work; try again with fresh state"}
+{"t":"2026-11-28T15:23:38.611Z","step":"post","why":"push:mempool.space:977951","error":true,"ms":5516,"since_seen_ms":5669,"first_seen":"https://mempool.space","ok":false,"outcome":"unknown","headers":1,"from_height":977951,"to_height":977951,"source_height":977951,"source":"http://127.0.0.1:44519","message":"No reliable submission result was received. Check status and settlement before retrying; this action may already have been accepted."}
+{"t":"2026-11-28T15:23:38.909Z","step":"post","why":"push:mempool.space:977951","error":true,"ms":4714,"since_seen_ms":5967,"first_seen":"https://mempool.space","ok":false,"outcome":"rejected","headers":1,"from_height":977951,"to_height":977951,"source_height":977951,"source":"http://127.0.0.1:44519","message":"The network already has these headers."}
+{"t":"2026-11-28T15:23:38.909Z","step":"lost","net_tip":977951,"target":977951,"since_seen_ms":5967}
