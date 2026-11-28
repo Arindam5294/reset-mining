@@ -6400,3 +6400,4 @@
 {"t":"2026-11-28T17:25:19.824Z","step":"lost","net_tip":977960,"target":977960,"since_seen_ms":3956}
 {"t":"2026-11-28T17:33:59.971Z","step":"lost","net_tip":977962,"target":977962,"since_seen_ms":3836}
 {"t":"2026-11-28T17:37:20.370Z","step":"lost","net_tip":977963,"target":977963,"since_seen_ms":4260}
+{"t":"2026-11-28T17:40:02.554Z","step":"lost","net_tip":977964,"target":977964,"since_seen_ms":3844}
