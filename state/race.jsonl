@@ -6493,3 +6493,4 @@
 {"t":"2026-11-28T20:44:16.016Z","step":"post","why":"retry","error":true,"ms":461,"since_seen_ms":null,"raw":"Service returned invalid JSON."}
 {"t":"2026-11-28T20:44:20.222Z","step":"lost","net_tip":977984,"target":977984,"since_seen_ms":80593}
 {"t":"2026-11-28T20:48:25.031Z","step":"lost","net_tip":977985,"target":977985,"since_seen_ms":3820}
+{"t":"2026-11-28T20:57:36.366Z","step":"lost","net_tip":977986,"target":977986,"since_seen_ms":3846}
