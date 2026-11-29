@@ -6520,3 +6520,4 @@
 {"t":"2026-11-29T02:35:32.491Z","step":"lost","net_tip":978009,"target":978009,"since_seen_ms":3832}
 {"t":"2026-11-29T02:36:58.997Z","step":"lost","net_tip":978010,"target":978010,"since_seen_ms":3862}
 {"t":"2026-11-29T03:05:04.209Z","step":"lost","net_tip":978011,"target":978011,"since_seen_ms":3865}
+{"t":"2026-11-29T03:10:08.660Z","step":"lost","net_tip":978012,"target":978012,"since_seen_ms":3884}
