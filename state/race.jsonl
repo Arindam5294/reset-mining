@@ -6528,3 +6528,4 @@
 {"t":"2026-11-29T03:32:54.196Z","step":"lost","net_tip":978017,"target":978017,"since_seen_ms":3826}
 {"t":"2026-11-29T03:33:47.529Z","step":"lost","net_tip":978018,"target":978018,"since_seen_ms":3826}
 {"t":"2026-11-29T03:54:32.155Z","step":"lost","net_tip":978019,"target":978019,"since_seen_ms":3861}
+{"t":"2026-11-29T03:55:33.025Z","step":"race_end","calls":761,"posted":0}
