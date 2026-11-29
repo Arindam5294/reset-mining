@@ -6614,3 +6614,4 @@
 {"t":"2026-11-29T20:03:03.373Z","step":"lost","net_tip":978110,"target":978110,"since_seen_ms":3723}
 {"t":"2026-11-29T20:03:41.179Z","step":"lost","net_tip":978111,"target":978111,"since_seen_ms":3703}
 {"t":"2026-11-29T20:45:28.370Z","step":"lost","net_tip":978113,"target":978113,"since_seen_ms":3715}
+{"t":"2026-11-29T21:10:26.951Z","step":"race_end","calls":750,"posted":0}
