@@ -6516,3 +6516,4 @@
 {"t":"2026-11-29T00:51:01.001Z","step":"lost","net_tip":978004,"target":978004,"since_seen_ms":3841}
 {"t":"2026-11-29T01:15:24.162Z","step":"lost","net_tip":978005,"target":978005,"since_seen_ms":3868}
 {"t":"2026-11-29T01:35:37.649Z","step":"lost","net_tip":978006,"target":978006,"since_seen_ms":3829}
+{"t":"2026-11-29T02:34:02.894Z","step":"lost","net_tip":978008,"target":978008,"since_seen_ms":3868}
