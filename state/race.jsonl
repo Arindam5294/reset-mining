@@ -6730,3 +6730,4 @@
 {"t":"2026-11-30T18:39:53.833Z","step":"lost","net_tip":978226,"target":978226,"since_seen_ms":3808}
 {"t":"2026-11-30T18:42:11.711Z","step":"lost","net_tip":978227,"target":978227,"since_seen_ms":4101}
 {"t":"2026-11-30T18:47:36.872Z","step":"lost","net_tip":978228,"target":978228,"since_seen_ms":3798}
+{"t":"2026-11-30T19:12:13.749Z","step":"lost","net_tip":978230,"target":978230,"since_seen_ms":3781}
