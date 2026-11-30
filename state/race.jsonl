@@ -6686,3 +6686,4 @@
 {"t":"2026-11-30T10:37:23.973Z","step":"post","why":"push:mempool.space:978182","error":true,"ms":934,"since_seen_ms":935,"first_seen":"https://mempool.space","ok":false,"outcome":"rejected","headers":1,"from_height":978182,"to_height":978182,"source_height":978182,"source":"http://127.0.0.1:33873","message":"The gateway is busy. Wait before trying again."}
 {"t":"2026-11-30T10:37:24.602Z","step":"post","why":"push:mempool.space:978182","error":true,"ms":463,"since_seen_ms":null,"raw":"State changed during puzzle work; try again with fresh state"}
 {"t":"2026-11-30T10:37:28.983Z","step":"lost","net_tip":978182,"target":978182,"since_seen_ms":5945}
+{"t":"2026-11-30T10:41:16.640Z","step":"lost","net_tip":978183,"target":978183,"since_seen_ms":3887}
