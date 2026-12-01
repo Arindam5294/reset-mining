@@ -6862,3 +6862,5 @@
 {"t":"2026-12-01T17:29:58.992Z","step":"lost","net_tip":978359,"target":978359,"since_seen_ms":3814}
 {"t":"2026-12-01T17:30:29.685Z","step":"lost","net_tip":978360,"target":978360,"since_seen_ms":3894}
 {"t":"2026-12-01T17:44:59.513Z","step":"lost","net_tip":978361,"target":978361,"since_seen_ms":3975}
+{"t":"2026-12-01T17:54:52.621Z","step":"post","why":"push:mempool.space:978363","error":true,"ms":3443,"since_seen_ms":3444,"first_seen":"https://mempool.space","ok":false,"outcome":"rejected","headers":1,"from_height":978363,"to_height":978363,"source_height":978363,"source":"http://127.0.0.1:36127","message":"The network already has these headers."}
+{"t":"2026-12-01T17:54:53.364Z","step":"lost","net_tip":978363,"target":978363,"since_seen_ms":4187}
