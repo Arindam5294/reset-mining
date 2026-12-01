@@ -6770,3 +6770,4 @@
 {"t":"2026-12-01T01:08:50.287Z","step":"lost","net_tip":978265,"target":978265,"since_seen_ms":4119}
 {"t":"2026-12-01T01:37:55.665Z","step":"lost","net_tip":978267,"target":978267,"since_seen_ms":3885}
 {"t":"2026-12-01T01:46:07.898Z","step":"lost","net_tip":978268,"target":978268,"since_seen_ms":3885}
+{"t":"2026-12-01T01:55:51.782Z","step":"race_end","calls":770,"posted":0}
