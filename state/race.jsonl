@@ -6760,3 +6760,6 @@
 {"t":"2026-12-01T00:21:49.788Z","step":"lost","net_tip":978257,"target":978257,"since_seen_ms":3882}
 {"t":"2026-12-01T00:30:12.182Z","step":"lost","net_tip":978258,"target":978258,"since_seen_ms":3886}
 {"t":"2026-12-01T00:32:15.863Z","step":"lost","net_tip":978259,"target":978259,"since_seen_ms":4261}
+{"t":"2026-12-01T00:32:22.282Z","step":"post","why":"push:mempool.space:978260","error":true,"ms":2425,"since_seen_ms":2426,"first_seen":"https://mempool.space","ok":false,"outcome":"rejected","headers":1,"from_height":978260,"to_height":978260,"source_height":978260,"source":"http://127.0.0.1:33271","message":"The gateway is busy. Wait before trying again."}
+{"t":"2026-12-01T00:32:22.510Z","step":"post","why":"push:mempool.space:978260","error":true,"ms":1553,"since_seen_ms":null,"raw":"State changed during puzzle work; try again with fresh state"}
+{"t":"2026-12-01T00:32:25.610Z","step":"lost","net_tip":978260,"target":978260,"since_seen_ms":5754}
