@@ -6764,3 +6764,4 @@
 {"t":"2026-12-01T00:32:22.510Z","step":"post","why":"push:mempool.space:978260","error":true,"ms":1553,"since_seen_ms":null,"raw":"State changed during puzzle work; try again with fresh state"}
 {"t":"2026-12-01T00:32:25.610Z","step":"lost","net_tip":978260,"target":978260,"since_seen_ms":5754}
 {"t":"2026-12-01T00:32:43.216Z","step":"lost","net_tip":978261,"target":978261,"since_seen_ms":3993}
+{"t":"2026-12-01T00:38:54.829Z","step":"lost","net_tip":978262,"target":978262,"since_seen_ms":3886}
