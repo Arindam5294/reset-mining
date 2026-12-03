@@ -7146,3 +7146,4 @@
 {"t":"2026-12-03T16:44:07.837Z","step":"lost","net_tip":978646,"target":978646,"since_seen_ms":4436}
 {"t":"2026-12-03T16:49:56.520Z","step":"lost","net_tip":978647,"target":978647,"since_seen_ms":5199}
 {"t":"2026-12-03T17:10:55.221Z","step":"race_end","calls":771,"posted":0}
+{"t":"2026-12-03T17:15:27.212Z","step":"race_start","v":3,"minutes":340,"poll_ms":2000,"lanes":4,"gap_ms":1100,"sources":["https://mempool.space","https://blockstream.info","https://mempool.emzy.de"]}
