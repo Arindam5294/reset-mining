@@ -7079,3 +7079,4 @@
 {"t":"2026-12-03T05:22:25.669Z","step":"lost","net_tip":978580,"target":978580,"since_seen_ms":4363}
 {"t":"2026-12-03T05:22:57.994Z","step":"lost","net_tip":978581,"target":978581,"since_seen_ms":4281}
 {"t":"2026-12-03T05:24:54.485Z","step":"lost","net_tip":978582,"target":978582,"since_seen_ms":4352}
+{"t":"2026-12-03T05:40:45.007Z","step":"race_end","calls":800,"posted":0}
