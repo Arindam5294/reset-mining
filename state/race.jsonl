@@ -7168,3 +7168,4 @@
 {"t":"2026-12-03T22:07:21.448Z","step":"lost","net_tip":978668,"target":978668,"since_seen_ms":4269}
 {"t":"2026-12-03T22:07:45.441Z","step":"lost","net_tip":978669,"target":978669,"since_seen_ms":4263}
 {"t":"2026-12-03T22:45:58.301Z","step":"lost","net_tip":978670,"target":978670,"since_seen_ms":3836}
+{"t":"2026-12-03T22:55:41.535Z","step":"race_end","calls":739,"posted":0}
