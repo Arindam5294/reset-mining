@@ -8325,3 +8325,5 @@
 {"t":"2026-12-03T21:00:28.836Z","step":"pass","tip":978661,"counted":978656,"round":1494,"window_open":true,"balance":"0.01000000","deposit":"0.00000000","claim":null,"strikes":0,"exits":0}
 {"t":"2026-12-03T21:15:30.200Z","step":"post_headers","outcome":"nothing_new","tip":978662}
 {"t":"2026-12-03T21:15:30.201Z","step":"pass","tip":978662,"counted":978657,"round":1494,"window_open":true,"balance":"0.01000000","deposit":"0.00000000","claim":null,"strikes":0,"exits":0}
+{"t":"2026-12-03T21:30:27.184Z","step":"post_headers","outcome":"nothing_new","tip":978664}
+{"t":"2026-12-03T21:30:27.185Z","step":"pass","tip":978664,"counted":978659,"round":1494,"window_open":false,"balance":"0.01000000","deposit":"0.00000000","claim":null,"strikes":0,"exits":0}
