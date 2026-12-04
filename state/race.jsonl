@@ -7254,3 +7254,4 @@
 {"t":"2026-12-04T13:27:36.705Z","step":"post","why":"push:mempool.space:978754","error":true,"ms":5002,"since_seen_ms":null,"raw":"Service unavailable or invalid response. Check the configured connection."}
 {"t":"2026-12-04T13:27:37.251Z","step":"lost","net_tip":978754,"target":978754,"since_seen_ms":6652}
 {"t":"2026-12-04T13:48:40.472Z","step":"lost","net_tip":978755,"target":978755,"since_seen_ms":3830}
+{"t":"2026-12-04T13:55:13.152Z","step":"lost","net_tip":978756,"target":978756,"since_seen_ms":4173}
