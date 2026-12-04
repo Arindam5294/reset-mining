@@ -7250,3 +7250,6 @@
 {"t":"2026-12-04T12:50:48.670Z","step":"lost","net_tip":978751,"target":978751,"since_seen_ms":3808}
 {"t":"2026-12-04T13:06:40.081Z","step":"lost","net_tip":978752,"target":978752,"since_seen_ms":3841}
 {"t":"2026-12-04T13:09:15.299Z","step":"lost","net_tip":978753,"target":978753,"since_seen_ms":3832}
+{"t":"2026-12-04T13:27:35.601Z","step":"post","why":"push:mempool.space:978754","error":true,"ms":5000,"since_seen_ms":null,"raw":"Service unavailable or invalid response. Check the configured connection."}
+{"t":"2026-12-04T13:27:36.705Z","step":"post","why":"push:mempool.space:978754","error":true,"ms":5002,"since_seen_ms":null,"raw":"Service unavailable or invalid response. Check the configured connection."}
+{"t":"2026-12-04T13:27:37.251Z","step":"lost","net_tip":978754,"target":978754,"since_seen_ms":6652}
