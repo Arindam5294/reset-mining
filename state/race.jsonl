@@ -7258,3 +7258,4 @@
 {"t":"2026-12-04T13:55:43.680Z","step":"post","why":"heartbeat","error":true,"ms":509,"since_seen_ms":null,"raw":"Service returned invalid JSON."}
 {"t":"2026-12-04T14:02:49.468Z","step":"lost","net_tip":978757,"target":978757,"since_seen_ms":3822}
 {"t":"2026-12-04T14:29:04.004Z","step":"lost","net_tip":978758,"target":978758,"since_seen_ms":3790}
+{"t":"2026-12-04T14:39:24.170Z","step":"lost","net_tip":978759,"target":978759,"since_seen_ms":4074}
