@@ -7354,3 +7354,4 @@
 {"t":"2026-12-05T08:43:01.684Z","step":"lost","net_tip":978857,"target":978857,"since_seen_ms":3825}
 {"t":"2026-12-05T08:58:30.798Z","step":"lost","net_tip":978858,"target":978858,"since_seen_ms":3709}
 {"t":"2026-12-05T09:08:44.198Z","step":"lost","net_tip":978859,"target":978859,"since_seen_ms":3821}
+{"t":"2026-12-05T09:25:32.696Z","step":"race_end","calls":767,"posted":0}
