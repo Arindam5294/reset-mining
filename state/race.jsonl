@@ -7552,3 +7552,4 @@
 {"t":"2026-12-06T20:09:07.547Z","step":"post","why":"poll:blockstream.info:979058","error":true,"ms":6486,"since_seen_ms":6488,"first_seen":"https://blockstream.info","ok":false,"outcome":"unknown","headers":1,"from_height":979058,"to_height":979058,"source_height":979058,"source":"http://127.0.0.1:33339","message":"No reliable submission result was received. Check status and settlement before retrying; this action may already have been accepted."}
 {"t":"2026-12-06T20:09:07.547Z","step":"lost","net_tip":979058,"target":979058,"since_seen_ms":6488}
 {"t":"2026-12-06T20:13:29.554Z","step":"lost","net_tip":979059,"target":979059,"since_seen_ms":3717}
+{"t":"2026-12-06T20:32:30.530Z","step":"lost","net_tip":979060,"target":979060,"since_seen_ms":3723}
