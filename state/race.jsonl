@@ -7540,3 +7540,6 @@
 {"t":"2026-12-06T19:30:13.330Z","step":"lost","net_tip":979049,"target":979049,"since_seen_ms":4182}
 {"t":"2026-12-06T19:30:35.586Z","step":"lost","net_tip":979050,"target":979050,"since_seen_ms":3821}
 {"t":"2026-12-06T19:30:47.502Z","step":"lost","net_tip":979051,"target":979051,"since_seen_ms":3828}
+{"t":"2026-12-06T19:31:26.099Z","step":"post","why":"push:mempool.space:979052","error":true,"ms":1262,"since_seen_ms":2364,"first_seen":"https://mempool.space","ok":false,"outcome":"rejected","headers":1,"from_height":979052,"to_height":979052,"source_height":979052,"source":"http://127.0.0.1:34781","message":"The gateway is busy. Wait before trying again."}
+{"t":"2026-12-06T19:31:29.104Z","step":"post","why":"push:mempool.space:979052","error":true,"ms":5367,"since_seen_ms":5369,"first_seen":"https://mempool.space","ok":false,"outcome":"rejected","headers":1,"from_height":979052,"to_height":979052,"source_height":979052,"source":"http://127.0.0.1:34781","message":"The network already has these headers."}
+{"t":"2026-12-06T19:31:29.104Z","step":"lost","net_tip":979052,"target":979052,"since_seen_ms":5369}
