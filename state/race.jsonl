@@ -7549,3 +7549,5 @@
 {"t":"2026-12-06T19:55:35.724Z","step":"race_end","calls":774,"posted":0}
 {"t":"2026-12-06T20:00:23.610Z","step":"race_start","v":3,"minutes":340,"poll_ms":2000,"lanes":4,"gap_ms":1100,"sources":["https://mempool.space","https://blockstream.info","https://mempool.emzy.de"]}
 {"t":"2026-12-06T20:08:04.495Z","step":"lost","net_tip":979057,"target":979057,"since_seen_ms":3822}
+{"t":"2026-12-06T20:09:07.547Z","step":"post","why":"poll:blockstream.info:979058","error":true,"ms":6486,"since_seen_ms":6488,"first_seen":"https://blockstream.info","ok":false,"outcome":"unknown","headers":1,"from_height":979058,"to_height":979058,"source_height":979058,"source":"http://127.0.0.1:33339","message":"No reliable submission result was received. Check status and settlement before retrying; this action may already have been accepted."}
+{"t":"2026-12-06T20:09:07.547Z","step":"lost","net_tip":979058,"target":979058,"since_seen_ms":6488}
