@@ -15,7 +15,7 @@ Updated **2026-12-07 12:00 UTC** (every 15 min)
 | This round's claim | none |
 | Strikes | 0 |
 | Header posts won (logged) | 0 |
-| Bitcoin tip | 979154 |
+| Bitcoin tip | 979155 |
 
 [Full activity log](state/activity.jsonl)
 <!-- status:end -->
