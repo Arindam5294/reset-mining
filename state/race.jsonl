@@ -7705,3 +7705,4 @@
 {"t":"2026-12-08T00:34:32.811Z","step":"lost","net_tip":979220,"target":979220,"since_seen_ms":3854}
 {"t":"2026-12-08T00:37:09.011Z","step":"post","why":"heartbeat","error":true,"ms":2484,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:39959 is unavailable. Try again later or set another source."}
 {"t":"2026-12-08T00:40:45.199Z","step":"race_end","calls":760,"posted":0}
+{"t":"2026-12-08T02:45:27.480Z","step":"race_start","v":3,"minutes":340,"poll_ms":2000,"lanes":4,"gap_ms":1100,"sources":["https://mempool.space","https://blockstream.info","https://mempool.emzy.de"]}
