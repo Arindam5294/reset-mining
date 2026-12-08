@@ -7776,3 +7776,4 @@
 {"t":"2026-12-08T15:24:47.489Z","step":"lost","net_tip":979296,"target":979296,"since_seen_ms":3929}
 {"t":"2026-12-08T16:00:02.440Z","step":"post","why":"push:mempool.space:979298","error":true,"ms":5001,"since_seen_ms":null,"raw":"Service unavailable or invalid response. Check the configured connection."}
 {"t":"2026-12-08T16:00:02.440Z","step":"lost","net_tip":979298,"target":979298,"since_seen_ms":8303}
+{"t":"2026-12-08T16:06:10.511Z","step":"lost","net_tip":979299,"target":979299,"since_seen_ms":4627}
