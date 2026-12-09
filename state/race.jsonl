@@ -7850,3 +7850,4 @@
 {"t":"2026-12-09T05:24:53.204Z","step":"post","why":"push:mempool.space:979371","error":true,"ms":753,"since_seen_ms":1854,"first_seen":"https://mempool.space","ok":false,"outcome":"rejected","headers":1,"from_height":979371,"to_height":979371,"source_height":979371,"source":"http://127.0.0.1:39115","message":"The gateway is busy. Wait before trying again."}
 {"t":"2026-12-09T05:24:55.415Z","step":"post","why":"push:mempool.space:979371","error":true,"ms":4064,"since_seen_ms":4065,"first_seen":"https://mempool.space","ok":false,"outcome":"rejected","headers":1,"from_height":979371,"to_height":979371,"source_height":979371,"source":"http://127.0.0.1:39115","message":"The network already has these headers."}
 {"t":"2026-12-09T05:24:56.171Z","step":"lost","net_tip":979371,"target":979371,"since_seen_ms":4821}
+{"t":"2026-12-09T05:29:41.402Z","step":"lost","net_tip":979372,"target":979372,"since_seen_ms":4330}
