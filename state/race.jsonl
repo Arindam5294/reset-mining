@@ -7905,3 +7905,4 @@
 {"t":"2026-12-09T12:36:42.074Z","step":"lost","net_tip":979425,"target":979425,"since_seen_ms":3817}
 {"t":"2026-12-09T12:48:58.228Z","step":"lost","net_tip":979426,"target":979426,"since_seen_ms":3914}
 {"t":"2026-12-09T13:00:44.799Z","step":"lost","net_tip":979427,"target":979427,"since_seen_ms":3939}
+{"t":"2026-12-09T13:10:27.814Z","step":"race_end","calls":795,"posted":0}
