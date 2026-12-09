@@ -7924,3 +7924,8 @@
 {"t":"2026-12-09T16:31:14.680Z","step":"lost","net_tip":979444,"target":979444,"since_seen_ms":3942}
 {"t":"2026-12-09T16:33:01.954Z","step":"lost","net_tip":979445,"target":979445,"since_seen_ms":3797}
 {"t":"2026-12-09T17:22:54.490Z","step":"lost","net_tip":979447,"target":979447,"since_seen_ms":3839}
+{"t":"2026-12-09T17:23:11.706Z","step":"post","why":"push:mempool.space:979448","error":true,"ms":1739,"since_seen_ms":1740,"first_seen":"https://mempool.space","ok":false,"outcome":"rejected","headers":1,"from_height":979448,"to_height":979448,"source_height":979448,"source":"http://127.0.0.1:37977","message":"The gateway is busy. Wait before trying again."}
+{"t":"2026-12-09T17:23:12.004Z","step":"post","why":"push:mempool.space:979448","error":true,"ms":937,"since_seen_ms":2038,"first_seen":"https://mempool.space","ok":false,"outcome":"rejected","headers":1,"from_height":979448,"to_height":979448,"source_height":979448,"source":"http://127.0.0.1:37977","message":"The gateway is busy. Wait before trying again."}
+{"t":"2026-12-09T17:23:13.486Z","step":"post","why":"push:mempool.space:979448","error":true,"ms":1319,"since_seen_ms":3520,"first_seen":"https://mempool.space","ok":false,"outcome":"rejected","headers":1,"from_height":979448,"to_height":979448,"source_height":979448,"source":"http://127.0.0.1:37977","message":"The gateway is busy. Wait before trying again."}
+{"t":"2026-12-09T17:23:15.178Z","step":"post","why":"push:mempool.space:979448","error":true,"ms":1911,"since_seen_ms":null,"raw":"State changed during puzzle work; try again with fresh state"}
+{"t":"2026-12-09T17:23:17.907Z","step":"lost","net_tip":979448,"target":979448,"since_seen_ms":7941}
