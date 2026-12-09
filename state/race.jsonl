@@ -7930,3 +7930,4 @@
 {"t":"2026-12-09T17:23:15.178Z","step":"post","why":"push:mempool.space:979448","error":true,"ms":1911,"since_seen_ms":null,"raw":"State changed during puzzle work; try again with fresh state"}
 {"t":"2026-12-09T17:23:17.907Z","step":"lost","net_tip":979448,"target":979448,"since_seen_ms":7941}
 {"t":"2026-12-09T17:23:48.310Z","step":"lost","net_tip":979449,"target":979449,"since_seen_ms":4064}
+{"t":"2026-12-09T17:34:19.277Z","step":"lost","net_tip":979451,"target":979450,"since_seen_ms":4558}
