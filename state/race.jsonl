@@ -8091,3 +8091,4 @@
 {"t":"2026-12-10T15:35:04.731Z","step":"lost","net_tip":979571,"target":979571,"since_seen_ms":3880}
 {"t":"2026-12-10T15:40:56.477Z","step":"lost","net_tip":979572,"target":979572,"since_seen_ms":3860}
 {"t":"2026-12-10T15:45:49.332Z","step":"lost","net_tip":979573,"target":979573,"since_seen_ms":3910}
+{"t":"2026-12-10T15:54:28.760Z","step":"lost","net_tip":979574,"target":979574,"since_seen_ms":3898}
