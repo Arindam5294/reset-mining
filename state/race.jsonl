@@ -8077,3 +8077,4 @@
 {"t":"2026-12-10T14:04:04.822Z","step":"post","why":"retry","error":true,"ms":158,"since_seen_ms":null,"raw":"Service returned invalid JSON."}
 {"t":"2026-12-10T14:04:09.623Z","step":"lost","net_tip":979554,"target":979554,"since_seen_ms":52276}
 {"t":"2026-12-10T14:12:37.401Z","step":"lost","net_tip":979556,"target":979556,"since_seen_ms":3890}
+{"t":"2026-12-10T14:22:02.896Z","step":"lost","net_tip":979559,"target":979559,"since_seen_ms":3892}
