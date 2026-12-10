@@ -8011,3 +8011,4 @@
 {"t":"2026-12-10T10:16:45.096Z","step":"lost","net_tip":979530,"target":979530,"since_seen_ms":3757}
 {"t":"2026-12-10T10:34:03.872Z","step":"lost","net_tip":979531,"target":979531,"since_seen_ms":3830}
 {"t":"2026-12-10T10:36:55.790Z","step":"lost","net_tip":979532,"target":979532,"since_seen_ms":3825}
+{"t":"2026-12-10T10:52:28.254Z","step":"lost","net_tip":979533,"target":979533,"since_seen_ms":4618}
