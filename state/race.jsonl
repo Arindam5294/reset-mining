@@ -8238,3 +8238,4 @@
 {"t":"2026-12-11T21:34:59.852Z","step":"lost","net_tip":979723,"target":979723,"since_seen_ms":4291}
 {"t":"2026-12-11T21:58:07.706Z","step":"lost","net_tip":979724,"target":979724,"since_seen_ms":3795}
 {"t":"2026-12-11T22:20:29.364Z","step":"lost","net_tip":979726,"target":979726,"since_seen_ms":3834}
+{"t":"2026-12-11T22:31:04.760Z","step":"lost","net_tip":979727,"target":979727,"since_seen_ms":3853}
