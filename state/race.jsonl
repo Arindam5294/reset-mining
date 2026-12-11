@@ -8159,3 +8159,4 @@
 {"t":"2026-12-11T04:47:20.084Z","step":"lost","net_tip":979643,"target":979643,"since_seen_ms":3789}
 {"t":"2026-12-11T04:54:11.977Z","step":"lost","net_tip":979644,"target":979644,"since_seen_ms":3817}
 {"t":"2026-12-11T05:02:23.100Z","step":"lost","net_tip":979645,"target":979645,"since_seen_ms":3826}
+{"t":"2026-12-11T05:25:49.499Z","step":"race_end","calls":751,"posted":0}
