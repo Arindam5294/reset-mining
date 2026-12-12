@@ -8389,3 +8389,4 @@
 {"t":"2026-12-12T23:15:17.804Z","step":"lost","net_tip":979883,"target":979883,"since_seen_ms":4150}
 {"t":"2026-12-12T23:24:05.862Z","step":"lost","net_tip":979884,"target":979884,"since_seen_ms":3701}
 {"t":"2026-12-12T23:26:21.203Z","step":"lost","net_tip":979885,"target":979885,"since_seen_ms":3842}
+{"t":"2026-12-12T23:29:01.912Z","step":"lost","net_tip":979886,"target":979886,"since_seen_ms":3695}
