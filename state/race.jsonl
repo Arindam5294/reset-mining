@@ -8334,3 +8334,4 @@
 {"t":"2026-12-12T14:00:07.627Z","step":"lost","net_tip":979824,"target":979824,"since_seen_ms":3813}
 {"t":"2026-12-12T14:07:09.624Z","step":"lost","net_tip":979825,"target":979825,"since_seen_ms":3845}
 {"t":"2026-12-12T14:07:52.803Z","step":"lost","net_tip":979826,"target":979826,"since_seen_ms":4651}
+{"t":"2026-12-12T14:13:24.857Z","step":"lost","net_tip":979827,"target":979827,"since_seen_ms":3789}
