@@ -8504,3 +8504,4 @@
 {"t":"2026-12-13T19:04:41.339Z","step":"lost","net_tip":980014,"target":980014,"since_seen_ms":4223}
 {"t":"2026-12-13T19:07:05.925Z","step":"post","why":"push:mempool.space:980015","error":true,"ms":1959,"since_seen_ms":2109,"first_seen":"https://blockstream.info","ok":false,"outcome":"rejected","headers":1,"from_height":980016,"to_height":980016,"source_height":980016,"source":"http://127.0.0.1:39503","message":"The gateway is busy. Wait before trying again."}
 {"t":"2026-12-13T19:07:05.925Z","step":"lost","net_tip":980015,"target":980015,"since_seen_ms":5261}
+{"t":"2026-12-13T19:07:40.353Z","step":"lost","net_tip":980016,"target":980016,"since_seen_ms":36537}
