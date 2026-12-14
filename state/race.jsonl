@@ -8556,3 +8556,4 @@
 {"t":"2026-12-14T01:06:24.680Z","step":"lost","net_tip":980066,"target":980066,"since_seen_ms":3681}
 {"t":"2026-12-14T01:06:55.102Z","step":"post","why":"heartbeat","error":true,"ms":394,"since_seen_ms":null,"raw":"Service returned invalid JSON."}
 {"t":"2026-12-14T01:34:09.402Z","step":"lost","net_tip":980067,"target":980067,"since_seen_ms":3826}
+{"t":"2026-12-14T02:25:35.444Z","step":"race_end","calls":786,"posted":0}
