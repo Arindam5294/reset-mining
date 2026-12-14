@@ -8582,3 +8582,4 @@
 {"t":"2026-12-14T06:03:40.420Z","step":"lost","net_tip":980093,"target":980093,"since_seen_ms":3886}
 {"t":"2026-12-14T06:19:08.542Z","step":"post","why":"heartbeat","error":true,"ms":936,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:41941 is unavailable. Try again later or set another source."}
 {"t":"2026-12-14T06:24:31.164Z","step":"lost","net_tip":980094,"target":980094,"since_seen_ms":3913}
+{"t":"2026-12-14T06:49:11.114Z","step":"lost","net_tip":980097,"target":980097,"since_seen_ms":3853}
