@@ -8596,3 +8596,4 @@
 {"t":"2026-12-14T08:15:28.739Z","step":"race_start","v":3,"minutes":340,"poll_ms":2000,"lanes":4,"gap_ms":1100,"sources":["https://mempool.space","https://blockstream.info","https://mempool.emzy.de"]}
 {"t":"2026-12-14T08:33:08.602Z","step":"lost","net_tip":980107,"target":980107,"since_seen_ms":3839}
 {"t":"2026-12-14T08:40:45.993Z","step":"lost","net_tip":980108,"target":980108,"since_seen_ms":3866}
+{"t":"2026-12-14T09:03:15.989Z","step":"lost","net_tip":980109,"target":980109,"since_seen_ms":3847}
