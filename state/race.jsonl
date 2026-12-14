@@ -8551,3 +8551,6 @@
 {"t":"2026-12-14T00:40:33.632Z","step":"lost","net_tip":980063,"target":980063,"since_seen_ms":4221}
 {"t":"2026-12-14T00:55:42.978Z","step":"lost","net_tip":980064,"target":980064,"since_seen_ms":3773}
 {"t":"2026-12-14T00:58:58.472Z","step":"lost","net_tip":980065,"target":980065,"since_seen_ms":3753}
+{"t":"2026-12-14T01:06:24.475Z","step":"post","why":"push:mempool.space:980066","error":true,"ms":1273,"since_seen_ms":null,"raw":"Service returned invalid JSON."}
+{"t":"2026-12-14T01:06:24.680Z","step":"post","why":"push:mempool.space:980066","error":true,"ms":378,"since_seen_ms":null,"raw":"Service returned invalid JSON."}
+{"t":"2026-12-14T01:06:24.680Z","step":"lost","net_tip":980066,"target":980066,"since_seen_ms":3681}
