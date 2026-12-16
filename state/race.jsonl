@@ -8883,3 +8883,5 @@
 {"t":"2026-12-16T12:56:45.993Z","step":"lost","net_tip":980413,"target":980413,"since_seen_ms":4243}
 {"t":"2026-12-16T13:10:43.470Z","step":"lost","net_tip":980414,"target":980414,"since_seen_ms":3947}
 {"t":"2026-12-16T13:19:45.667Z","step":"lost","net_tip":980415,"target":980415,"since_seen_ms":3950}
+{"t":"2026-12-16T13:26:28.644Z","step":"post","why":"heartbeat","error":true,"ms":5002,"since_seen_ms":null,"raw":"Service unavailable or invalid response. Check the configured connection."}
+{"t":"2026-12-16T13:42:38.600Z","step":"lost","net_tip":980417,"target":980416,"since_seen_ms":4177}
