@@ -9050,3 +9050,4 @@
 {"t":"2026-12-17T21:54:11.277Z","step":"lost","net_tip":980592,"target":980592,"since_seen_ms":3840}
 {"t":"2026-12-17T22:11:09.506Z","step":"lost","net_tip":980593,"target":980593,"since_seen_ms":3838}
 {"t":"2026-12-17T22:18:03.023Z","step":"lost","net_tip":980594,"target":980594,"since_seen_ms":3812}
+{"t":"2026-12-17T22:25:42.254Z","step":"race_end","calls":748,"posted":0}
