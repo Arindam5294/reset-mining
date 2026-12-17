@@ -9013,3 +9013,6 @@
 {"t":"2026-12-17T14:35:16.128Z","step":"lost","net_tip":980555,"target":980555,"since_seen_ms":3790}
 {"t":"2026-12-17T14:49:33.486Z","step":"lost","net_tip":980556,"target":980556,"since_seen_ms":3787}
 {"t":"2026-12-17T15:13:20.768Z","step":"lost","net_tip":980557,"target":980557,"since_seen_ms":4220}
+{"t":"2026-12-17T15:14:20.509Z","step":"post","why":"push:mempool.space:980558","error":true,"ms":4753,"since_seen_ms":4754,"first_seen":"https://mempool.space","ok":false,"outcome":"rejected","headers":1,"from_height":980558,"to_height":980558,"source_height":980558,"source":"http://127.0.0.1:41177","message":"The network already has these headers."}
+{"t":"2026-12-17T15:14:20.983Z","step":"post","why":"push:mempool.space:980558","error":true,"ms":4127,"since_seen_ms":5228,"first_seen":"https://mempool.space","ok":false,"outcome":"rejected","headers":1,"from_height":980558,"to_height":980558,"source_height":980558,"source":"http://127.0.0.1:41177","message":"The network already has these headers."}
+{"t":"2026-12-17T15:14:20.983Z","step":"lost","net_tip":980558,"target":980558,"since_seen_ms":5228}
