@@ -9149,3 +9149,4 @@
 {"t":"2026-12-18T16:18:26.515Z","step":"post","why":"heartbeat","error":true,"ms":472,"since_seen_ms":null,"raw":"Service returned invalid JSON."}
 {"t":"2026-12-18T16:18:57.225Z","step":"post","why":"heartbeat","error":true,"ms":708,"since_seen_ms":null,"raw":"Service returned invalid JSON."}
 {"t":"2026-12-18T16:29:11.118Z","step":"lost","net_tip":980689,"target":980689,"since_seen_ms":3832}
+{"t":"2026-12-18T16:32:08.961Z","step":"lost","net_tip":980690,"target":980690,"since_seen_ms":3824}
