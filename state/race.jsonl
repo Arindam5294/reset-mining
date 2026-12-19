@@ -9275,3 +9275,5 @@
 {"t":"2026-12-19T17:45:26.063Z","step":"lost","net_tip":980823,"target":980823,"since_seen_ms":3689}
 {"t":"2026-12-19T17:52:29.327Z","step":"lost","net_tip":980824,"target":980824,"since_seen_ms":3765}
 {"t":"2026-12-19T18:00:25.403Z","step":"lost","net_tip":980825,"target":980825,"since_seen_ms":3702}
+{"t":"2026-12-19T18:12:40.330Z","step":"post","why":"heartbeat","error":true,"ms":357,"since_seen_ms":null,"raw":"Service returned invalid JSON."}
+{"t":"2026-12-19T18:29:10.861Z","step":"lost","net_tip":980826,"target":980826,"since_seen_ms":3708}
