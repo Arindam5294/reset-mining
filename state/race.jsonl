@@ -9370,3 +9370,4 @@
 {"t":"2026-12-20T14:43:25.888Z","step":"lost","net_tip":980939,"target":980939,"since_seen_ms":3805}
 {"t":"2026-12-20T14:54:34.463Z","step":"lost","net_tip":980940,"target":980940,"since_seen_ms":3806}
 {"t":"2026-12-20T14:56:20.536Z","step":"lost","net_tip":980941,"target":980941,"since_seen_ms":3886}
+{"t":"2026-12-20T15:12:34.731Z","step":"lost","net_tip":980942,"target":980942,"since_seen_ms":3809}
