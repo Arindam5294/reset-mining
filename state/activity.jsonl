@@ -11616,7 +11616,5 @@
 {"t":"2026-12-20T20:14:47.811Z","step":"pass","tip":980976,"counted":980971,"round":1879,"window_open":false,"balance":"0.01000000","deposit":"0.00000000","claim":null,"strikes":0,"exits":0}
 {"t":"2026-12-20T20:46:44.388Z","step":"post_headers","outcome":"nothing_new","tip":980977}
 {"t":"2026-12-20T20:46:44.388Z","step":"pass","tip":980977,"counted":980972,"round":1880,"window_open":true,"balance":"0.01000000","deposit":"0.00000000","claim":null,"strikes":0,"exits":0}
-{"t":"2026-12-20T21:15:32.740Z","step":"post_headers","outcome":"nothing_new","tip":980980}
-{"t":"2026-12-20T21:15:32.741Z","step":"pass","tip":980980,"counted":980975,"round":1880,"window_open":false,"balance":"0.01000000","deposit":"0.00000000","claim":null,"strikes":0,"exits":0}
-{"t":"2026-12-20T21:30:33.495Z","step":"post_headers","outcome":"nothing_new","tip":980981}
-{"t":"2026-12-20T21:30:33.495Z","step":"pass","tip":980981,"counted":980976,"round":1880,"window_open":false,"balance":"0.01000000","deposit":"0.00000000","claim":null,"strikes":0,"exits":0}
+{"t":"2026-12-20T21:31:28.911Z","step":"post_headers","outcome":"nothing_new","tip":980982}
+{"t":"2026-12-20T21:31:28.981Z","step":"pass","tip":980982,"counted":980977,"round":1880,"window_open":false,"balance":"0.01000000","deposit":"0.00000000","claim":null,"strikes":0,"exits":0}
