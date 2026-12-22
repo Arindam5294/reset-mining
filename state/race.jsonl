@@ -9549,3 +9549,12 @@
 {"t":"2026-12-22T08:22:00.875Z","step":"lost","net_tip":981145,"target":981145,"since_seen_ms":6035}
 {"t":"2026-12-22T08:41:59.187Z","step":"lost","net_tip":981146,"target":981146,"since_seen_ms":4001}
 {"t":"2026-12-22T08:45:07.450Z","step":"lost","net_tip":981147,"target":981147,"since_seen_ms":4008}
+{"t":"2026-12-22T08:45:36.908Z","step":"post","why":"push:mempool.space:981148","error":true,"ms":1321,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:34713 is unavailable. Try again later or set another source."}
+{"t":"2026-12-22T08:45:37.617Z","step":"post","why":"push:mempool.space:981148","error":true,"ms":930,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:34713 is unavailable. Try again later or set another source."}
+{"t":"2026-12-22T08:45:38.720Z","step":"post","why":"push:mempool.space:981148","error":true,"ms":933,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:34713 is unavailable. Try again later or set another source."}
+{"t":"2026-12-22T08:45:39.805Z","step":"post","why":"push:mempool.space:981148","error":true,"ms":917,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:34713 is unavailable. Try again later or set another source."}
+{"t":"2026-12-22T08:45:40.563Z","step":"post","why":"retry","error":true,"ms":574,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:34713 is unavailable. Try again later or set another source."}
+{"t":"2026-12-22T08:45:42.343Z","step":"post","why":"retry","error":true,"ms":1254,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:34713 is unavailable. Try again later or set another source."}
+{"t":"2026-12-22T08:45:43.281Z","step":"post","why":"retry","error":true,"ms":1092,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:34713 is unavailable. Try again later or set another source."}
+{"t":"2026-12-22T08:45:43.874Z","step":"post","why":"retry","error":true,"ms":585,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:34713 is unavailable. Try again later or set another source."}
+{"t":"2026-12-22T08:45:48.389Z","step":"lost","net_tip":981148,"target":981148,"since_seen_ms":12802}
