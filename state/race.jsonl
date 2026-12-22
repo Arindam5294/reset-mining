@@ -9540,3 +9540,4 @@
 {"t":"2026-12-22T05:55:38.957Z","step":"race_end","calls":722,"posted":0}
 {"t":"2026-12-22T06:00:42.762Z","step":"race_start","v":3,"minutes":340,"poll_ms":2000,"lanes":4,"gap_ms":1100,"sources":["https://mempool.space","https://blockstream.info","https://mempool.emzy.de"]}
 {"t":"2026-12-22T06:03:05.202Z","step":"lost","net_tip":981138,"target":981138,"since_seen_ms":4008}
+{"t":"2026-12-22T06:27:26.898Z","step":"lost","net_tip":981140,"target":981140,"since_seen_ms":4054}
