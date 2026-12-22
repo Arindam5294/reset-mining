@@ -9558,3 +9558,4 @@
 {"t":"2026-12-22T08:45:43.281Z","step":"post","why":"retry","error":true,"ms":1092,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:34713 is unavailable. Try again later or set another source."}
 {"t":"2026-12-22T08:45:43.874Z","step":"post","why":"retry","error":true,"ms":585,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:34713 is unavailable. Try again later or set another source."}
 {"t":"2026-12-22T08:45:48.389Z","step":"lost","net_tip":981148,"target":981148,"since_seen_ms":12802}
+{"t":"2026-12-22T09:10:03.936Z","step":"lost","net_tip":981150,"target":981150,"since_seen_ms":4021}
