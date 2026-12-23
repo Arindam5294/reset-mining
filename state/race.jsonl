@@ -9670,3 +9670,4 @@
 {"t":"2026-12-23T04:28:28.088Z","step":"lost","net_tip":981274,"target":981274,"since_seen_ms":3780}
 {"t":"2026-12-23T04:34:57.381Z","step":"lost","net_tip":981275,"target":981275,"since_seen_ms":3797}
 {"t":"2026-12-23T04:43:15.972Z","step":"lost","net_tip":981276,"target":981276,"since_seen_ms":3899}
+{"t":"2026-12-23T04:55:59.505Z","step":"race_end","calls":777,"posted":0}
