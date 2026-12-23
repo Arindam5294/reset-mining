@@ -9678,3 +9678,4 @@
 {"t":"2026-12-23T05:27:51.438Z","step":"post","why":"heartbeat","error":true,"ms":5001,"since_seen_ms":null,"raw":"Service unavailable or invalid response. Check the configured connection."}
 {"t":"2026-12-23T06:19:38.584Z","step":"lost","net_tip":981280,"target":981280,"since_seen_ms":3762}
 {"t":"2026-12-23T06:59:17.598Z","step":"lost","net_tip":981281,"target":981281,"since_seen_ms":3715}
+{"t":"2026-12-23T07:00:26.021Z","step":"lost","net_tip":981282,"target":981282,"since_seen_ms":3770}
