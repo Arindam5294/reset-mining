@@ -12082,3 +12082,4 @@
 {"t":"2026-12-23T06:45:32.602Z","step":"pass","tip":981280,"counted":981275,"round":1930,"window_open":false,"balance":"0.01000000","deposit":"0.00000000","claim":null,"strikes":0,"exits":0}
 {"t":"2026-12-23T07:00:46.271Z","step":"post_headers","outcome":"nothing_new","tip":981282}
 {"t":"2026-12-23T07:00:46.271Z","step":"pass","tip":981282,"counted":981277,"round":1930,"window_open":false,"balance":"0.01000000","deposit":"0.00000000","claim":null,"strikes":0,"exits":0}
+{"t":"2026-12-23T07:04:55.130Z","step":"pass","tip":981283,"counted":981278,"round":1931,"window_open":true,"balance":"0.01000000","deposit":"0.00000000","claim":null,"strikes":0,"exits":0}
