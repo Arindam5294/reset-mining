@@ -4,7 +4,7 @@
 
 <!-- status:start -->
 ## Live status
-Updated **2026-12-22 23:45 UTC** (every 15 min)
+Updated **2026-12-23 00:00 UTC** (every 15 min)
 
 | | |
 |---|---|
@@ -15,7 +15,7 @@ Updated **2026-12-22 23:45 UTC** (every 15 min)
 | This round's claim | none |
 | Strikes | 0 |
 | Header posts won (logged) | 0 |
-| Bitcoin tip | 981244 |
+| Bitcoin tip | 981245 |
 
 [Full activity log](state/activity.jsonl)
 <!-- status:end -->
