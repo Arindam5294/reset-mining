@@ -9762,3 +9762,10 @@
 {"t":"2026-12-23T12:28:24.502Z","step":"post","why":"poll:blockstream.info:981305","error":true,"ms":2485,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:35385 is unavailable. Try again later or set another source."}
 {"t":"2026-12-23T12:28:25.594Z","step":"post","why":"poll:blockstream.info:981305","error":true,"ms":2476,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:35385 is unavailable. Try again later or set another source."}
 {"t":"2026-12-23T12:28:25.594Z","step":"lost","net_tip":981305,"target":981305,"since_seen_ms":4679}
+{"t":"2026-12-23T12:31:30.260Z","step":"post","why":"heartbeat","error":true,"ms":2680,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:35385 is unavailable. Try again later or set another source."}
+{"t":"2026-12-23T12:32:02.741Z","step":"post","why":"heartbeat","error":true,"ms":2481,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:35385 is unavailable. Try again later or set another source."}
+{"t":"2026-12-23T12:32:35.220Z","step":"post","why":"heartbeat","error":true,"ms":2480,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:35385 is unavailable. Try again later or set another source."}
+{"t":"2026-12-23T14:36:30.707Z","step":"post","why":"poll:blockstream.info:981315","error":true,"ms":2276,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:35385 is unavailable. Try again later or set another source."}
+{"t":"2026-12-23T14:36:33.110Z","step":"post","why":"poll:blockstream.info:981315","error":true,"ms":2479,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:35385 is unavailable. Try again later or set another source."}
+{"t":"2026-12-23T14:36:34.214Z","step":"post","why":"poll:blockstream.info:981315","error":true,"ms":2482,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:35385 is unavailable. Try again later or set another source."}
+{"t":"2026-12-23T14:36:34.214Z","step":"lost","net_tip":981315,"target":981315,"since_seen_ms":5784}
