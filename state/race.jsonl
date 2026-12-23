@@ -9655,3 +9655,4 @@
 {"t":"2026-12-23T01:56:28.527Z","step":"lost","net_tip":981259,"target":981259,"since_seen_ms":3881}
 {"t":"2026-12-23T02:09:16.527Z","step":"post","why":"heartbeat","error":true,"ms":5001,"since_seen_ms":null,"raw":"Service unavailable or invalid response. Check the configured connection."}
 {"t":"2026-12-23T02:16:53.606Z","step":"lost","net_tip":981261,"target":981261,"since_seen_ms":3793}
+{"t":"2026-12-23T02:32:08.369Z","step":"lost","net_tip":981262,"target":981262,"since_seen_ms":3891}
