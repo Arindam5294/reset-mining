@@ -9876,3 +9876,5 @@
 {"t":"2026-12-24T05:33:16.656Z","step":"lost","net_tip":981396,"target":981396,"since_seen_ms":3777}
 {"t":"2026-12-24T05:38:04.343Z","step":"lost","net_tip":981398,"target":981398,"since_seen_ms":3841}
 {"t":"2026-12-24T05:53:20.209Z","step":"lost","net_tip":981399,"target":981399,"since_seen_ms":3827}
+{"t":"2026-12-24T06:07:37.888Z","step":"post","why":"heartbeat","error":true,"ms":2777,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:38135 is unavailable. Try again later or set another source."}
+{"t":"2026-12-24T06:09:24.544Z","step":"lost","net_tip":981400,"target":981400,"since_seen_ms":3980}
