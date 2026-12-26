@@ -10179,3 +10179,4 @@
 {"t":"2026-12-26T19:15:26.599Z","step":"race_start","v":3,"minutes":340,"poll_ms":2000,"lanes":4,"gap_ms":1100,"sources":["https://mempool.space","https://blockstream.info","https://mempool.emzy.de"]}
 {"t":"2026-12-26T19:33:32.323Z","step":"lost","net_tip":981724,"target":981724,"since_seen_ms":3715}
 {"t":"2026-12-26T19:38:59.459Z","step":"lost","net_tip":981725,"target":981725,"since_seen_ms":3732}
+{"t":"2026-12-26T19:40:31.402Z","step":"lost","net_tip":981726,"target":981726,"since_seen_ms":3800}
