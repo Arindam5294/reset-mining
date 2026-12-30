@@ -10709,3 +10709,4 @@
 {"t":"2026-12-30T21:11:44.603Z","step":"lost","net_tip":982359,"target":982359,"since_seen_ms":3718}
 {"t":"2026-12-30T21:29:41.089Z","step":"lost","net_tip":982360,"target":982360,"since_seen_ms":3741}
 {"t":"2026-12-30T21:35:42.877Z","step":"lost","net_tip":982361,"target":982361,"since_seen_ms":3725}
+{"t":"2026-12-30T21:40:47.182Z","step":"race_end","calls":773,"posted":0}
