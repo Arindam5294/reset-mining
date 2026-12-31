@@ -13783,3 +13783,5 @@
 {"t":"2026-12-31T23:15:33.466Z","step":"pass","tip":982530,"counted":982525,"round":2138,"window_open":false,"balance":"0.01000000","deposit":"0.00000000","claim":null,"strikes":0,"exits":0}
 {"t":"2026-12-31T23:30:29.553Z","step":"post_headers","outcome":"nothing_new","tip":982531}
 {"t":"2026-12-31T23:30:29.554Z","step":"pass","tip":982531,"counted":982526,"round":2139,"window_open":true,"balance":"0.01000000","deposit":"0.00000000","claim":null,"strikes":0,"exits":0}
+{"t":"2026-12-31T23:45:46.817Z","step":"post_headers","outcome":"The Bitcoin header source https://mempool.space is unavailable. Try again later or set another source."}
+{"t":"2026-12-31T23:45:46.818Z","step":"pass","tip":982534,"counted":982529,"round":2139,"window_open":false,"balance":"0.01000000","deposit":"0.00000000","claim":null,"strikes":0,"exits":0}
