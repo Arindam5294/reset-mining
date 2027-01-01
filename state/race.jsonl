@@ -10863,3 +10863,6 @@
 {"t":"2027-01-01T02:08:22.922Z","step":"lost","net_tip":982555,"target":982555,"since_seen_ms":3839}
 {"t":"2027-01-01T02:25:44.651Z","step":"race_end","calls":770,"posted":0}
 {"t":"2027-01-01T02:30:39.339Z","step":"race_start","v":3,"minutes":340,"poll_ms":2000,"lanes":4,"gap_ms":1100,"sources":["https://mempool.space","https://blockstream.info","https://mempool.emzy.de"]}
+{"t":"2027-01-01T02:32:01.173Z","step":"post","why":"poll:blockstream.info:982559","error":true,"ms":2525,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:43483 is unavailable. Try again later or set another source."}
+{"t":"2027-01-01T02:32:04.432Z","step":"post","why":"poll:blockstream.info:982559","error":true,"ms":2483,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:43483 is unavailable. Try again later or set another source."}
+{"t":"2027-01-01T02:32:04.432Z","step":"lost","net_tip":982559,"target":982559,"since_seen_ms":5785}
