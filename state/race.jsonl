@@ -10861,3 +10861,4 @@
 {"t":"2027-01-01T02:07:06.762Z","step":"lost","net_tip":982553,"target":982553,"since_seen_ms":3912}
 {"t":"2027-01-01T02:07:57.033Z","step":"lost","net_tip":982554,"target":982554,"since_seen_ms":3872}
 {"t":"2027-01-01T02:08:22.922Z","step":"lost","net_tip":982555,"target":982555,"since_seen_ms":3839}
+{"t":"2027-01-01T02:25:44.651Z","step":"race_end","calls":770,"posted":0}
