@@ -10961,3 +10961,4 @@
 {"t":"2027-01-01T17:15:18.616Z","step":"post","why":"heartbeat","error":true,"ms":5001,"since_seen_ms":null,"raw":"Service unavailable or invalid response. Check the configured connection."}
 {"t":"2027-01-01T17:23:17.350Z","step":"lost","net_tip":982641,"target":982641,"since_seen_ms":3798}
 {"t":"2027-01-01T17:25:01.889Z","step":"lost","net_tip":982642,"target":982642,"since_seen_ms":3887}
+{"t":"2027-01-01T17:39:04.118Z","step":"lost","net_tip":982643,"target":982643,"since_seen_ms":3884}
