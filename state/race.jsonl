@@ -10921,3 +10921,5 @@
 {"t":"2027-01-01T06:18:47.783Z","step":"post","why":"retry","error":true,"ms":2481,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:43483 is unavailable. Try again later or set another source."}
 {"t":"2027-01-01T06:18:51.080Z","step":"post","why":"retry","error":true,"ms":2477,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:43483 is unavailable. Try again later or set another source."}
 {"t":"2027-01-01T06:18:51.080Z","step":"lost","net_tip":982586,"target":982586,"since_seen_ms":22288}
+{"t":"2027-01-01T06:23:57.451Z","step":"post","why":"heartbeat","error":true,"ms":2496,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:43483 is unavailable. Try again later or set another source."}
+{"t":"2027-01-01T08:11:05.263Z","step":"race_end","calls":708,"posted":0}
