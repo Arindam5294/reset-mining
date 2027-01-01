@@ -10901,3 +10901,5 @@
 {"t":"2027-01-01T06:05:55.408Z","step":"post","why":"poll:blockstream.info:982584","error":true,"ms":2518,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:43483 is unavailable. Try again later or set another source."}
 {"t":"2027-01-01T06:05:56.468Z","step":"post","why":"poll:blockstream.info:982584","error":true,"ms":2478,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:43483 is unavailable. Try again later or set another source."}
 {"t":"2027-01-01T06:05:56.468Z","step":"lost","net_tip":982584,"target":982584,"since_seen_ms":5780}
+{"t":"2027-01-01T06:09:32.953Z","step":"post","why":"poll:blockstream.info:982585","error":true,"ms":2490,"since_seen_ms":null,"raw":"The Bitcoin header source http://127.0.0.1:43483 is unavailable. Try again later or set another source."}
+{"t":"2027-01-01T06:09:32.953Z","step":"lost","net_tip":982585,"target":982585,"since_seen_ms":4691}
