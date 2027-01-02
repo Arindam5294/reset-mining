@@ -4,18 +4,18 @@
 
 <!-- status:start -->
 ## Live status
-Updated **2027-01-02 02:00 UTC** (every 15 min)
+Updated **2027-01-02 02:15 UTC** (every 15 min)
 
 | | |
 |---|---|
 | Balance | **0.01000000 RESET** |
 | Locked (mining) | **0.00000000 RESET** |
 | Progress to 0.1 minimum | 10% |
-| Mine round | 2166 (claim window closed) |
+| Mine round | 2167 (claim window open) |
 | This round's claim | none |
 | Strikes | 0 |
 | Header posts won (logged) | 0 |
-| Bitcoin tip | 982697 |
+| Bitcoin tip | 982699 |
 
 [Full activity log](state/activity.jsonl)
 <!-- status:end -->
